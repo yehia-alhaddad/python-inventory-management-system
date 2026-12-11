@@ -1,8 +1,16 @@
-# Python Inventory Management System
+# Inventory Management System
 
-Console-based inventory management system in Python with file-backed persistence.
+A Python command-line application for managing store inventory, stock levels, and user accounts with file-based persistence.
 
-## Contents
-- `YEHIA_RASHEED_TP072510.py` — Main Python application.
-- `inventory.txt` — Inventory data store.
-- `userdata.txt` — User data store.
+## Key Features
+- Add, update, search, and track inventory items
+- User account management and authentication
+- Persistent storage via `inventory.txt` and `userdata.txt`
+
+## Project Structure
+- `YEHIA_RASHEED_TP072510.py` — Main application entry point
+- `inventory.txt` — Inventory records
+- `userdata.txt` — User credentials/records
+
+## Tech Stack
+- Python 3
