@@ -1,6 +1,10 @@
 # Inventory Management System (Python)
 
-A Python command-line application for managing store inventory, stock levels, and user accounts with file-based persistence.
+A command-line inventory and user management system in Python with persistent flat-file storage.
+
+## Key Features
+- User authentication and account management backed by `data/userdata.txt`
+- Inventory CRUD operations (add, update, search, and stock tracking) backed by `data/inventory.txt`
 
 ## Repository Structure
 ``text
@@ -10,6 +14,11 @@ A Python command-line application for managing store inventory, stock levels, an
 │   ├── inventory.txt
 │   └── userdata.txt
 └── README.md
+``
+
+## Usage
+``bash
+python src/inventory_management.py
 ``
 
 ## Tech Stack
