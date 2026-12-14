@@ -8,7 +8,7 @@ A Python command-line application for managing store inventory, stock levels, an
 - Persistent storage via `inventory.txt` and `userdata.txt`
 
 ## Project Structure
-- `YEHIA_RASHEED_TP072510.py` — Main application entry point
+- `inventory_management.py` — Main application entry point
 - `inventory.txt` — Inventory records
 - `userdata.txt` — User credentials/records
 
